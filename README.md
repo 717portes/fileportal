@@ -24,3 +24,4 @@ Both entry points launch the same current implementation. Open the local address
 ```
 ## Background & Resource Use
 The global mouse polling hook has been removed, so the server and Qt event loop stay idle outside of transfers. When the phone page is hidden, its WebSocket disconnects and reconnects once the page becomes visible again.
+idea from: canopy portal
