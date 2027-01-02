@@ -10,10 +10,6 @@ py -m pip install aiohttp PyQt6
 py server.py
 ```
 
-You can also start it with:
-```
-py portal.py
-```
 Both entry points launch the same current implementation. Open the local address printed in the console on your phone — both devices must be on the same local network.
 
 ## Usage
