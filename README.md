@@ -1,4 +1,4 @@
-<img width="1372" height="736" alt="ыыыы" src="https://github.com/user-attachments/assets/9da0766e-9c9b-41dd-9334-15bd969e23f2" />
+<img width="1372" height="736" alt="Gemini_Generated_Image_054c59534941c314" src="https://github.com/user-attachments/assets/69f15cb0-c727-4c28-b2b1-52cdf612190d" />
 # fileportal
 Crypto donation addresses and network warnings: [DONATE.md](DONATE.md)
 Local LAN file and clipboard portal connecting a mobile web UI to a Windows PC running an `aiohttp` server and `PyQt6` overlays.
